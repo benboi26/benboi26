@@ -4,7 +4,7 @@
 
 I studied **Electronics Engineering, Fine Arts and Management** at Ateneo de Manila University.
 
-That mix is my edge. I bring an engineer's thinking, a designer's eye and a business mindset to growth, treating it as **systems** you can measure, debug and automate.
+I bring an engineer's thinking, a designer's eye and a business mindset to growth, treating it as **systems** you can measure, debug and automate.
 
 ## Where it started: engineering projects
 
