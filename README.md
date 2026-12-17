@@ -2,9 +2,9 @@
 
 ### Marketing Engineer · AI Enthusiast · Cebu, Philippines 🇵🇭
 
-I spent **3 years in Electronics Engineering** at Ateneo de Manila University, writing C++, wiring Arduino circuits and solving differential equations. Then I **switched to marketing and business**.
+I studied **Electronics Engineering, Fine Arts and Management** at Ateneo de Manila University.
 
-That mix is my edge. I treat growth like an engineer: as **systems** you can measure, debug and automate.
+That mix is my edge. I bring an engineer's thinking, a designer's eye and a business mindset to growth, treating it as **systems** you can measure, debug and automate.
 
 ## What I do now
 
