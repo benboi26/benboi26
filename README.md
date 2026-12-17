@@ -6,12 +6,6 @@ I studied **Electronics Engineering, Fine Arts and Management** at Ateneo de Man
 
 That mix is my edge. I bring an engineer's thinking, a designer's eye and a business mindset to growth, treating it as **systems** you can measure, debug and automate.
 
-## What I do now
-
-- 📈 **Meta Ads Strategy & Operations** at [SG Digital](https://strategicgrowthdigital.com): ~6 years running ads for e-commerce brands, with around US$3M in ad spend managed
-- ⚙️ **Revenue systems:** lead generation, conversion and retention, built end to end
-- 🤖 **AI agents & automation:** designing and running a team of AI agents that handle real marketing and operations work
-
 ## Where it started: engineering projects
 
 | Project | Stack | What it is |
