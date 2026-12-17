@@ -1,6 +1,6 @@
 # Hi, I'm Benny 👋
 
-### Marketing Engineer · AI Enthusiast · Cebu, Philippines 🇵🇭
+### Marketing Engineer · AI Enthusiast · Philippines 🇵🇭
 
 I studied **Electronics Engineering, Fine Arts and Management** at Ateneo de Manila University.
 
